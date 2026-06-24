@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>냉장고 파먹기 도우미</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📋 냉장고 파먹기 도우미</h1>
+        
+        <div class="input-section">
+            <input type="text" id="foodName" placeholder="식재료 이름 (예: 두부)">
+            <input type="date" id="expiryDate">
+            <select id="storageType">
+                <option value="냉장">냉장</option>
+                <option value="냉동">냉동</option>
+            </select>
+            <button onclick="addFood()">추가하기</button>
+        </div>
+
+        <div class="list-section">
+            <h2>식재료 목록 (유통기한 순 정렬)</h2>
+            <ul id="foodList"></ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
